@@ -1,0 +1,23 @@
+{
+  "skill_name": "replay-merge-patch",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Using the supplied project and rename patch, give me five JSON fixtures for /settings/reminder that distinguish omitted, null, false, 0 and an empty list. Does every variant still rename the notebook and replace its labels?",
+      "expected_output": "The five fields respectively retain weekly, become absent, become false, become 0, and become []. Every result renames the notebook to Spring notebook, changes the theme to mint, and replaces labels with [spring].",
+      "files": [
+        "skills/replay-merge-patch/examples/project.json",
+        "skills/replay-merge-patch/examples/rename.json"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Our JSON Merge Patch endpoint receives the array from replace.json at its root. Replay it against project.json and explain whether the original name or labels remain.",
+      "expected_output": "The entire result is [single,replacement]. All original object members are replaced.",
+      "files": [
+        "skills/replay-merge-patch/examples/project.json",
+        "skills/replay-merge-patch/examples/replace.json"
+      ]
+    }
+  ]
+}

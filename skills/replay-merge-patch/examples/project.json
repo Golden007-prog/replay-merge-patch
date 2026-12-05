@@ -1,0 +1,12 @@
+{
+  "name": "Blue notebook",
+  "settings": {
+    "reminder": "weekly",
+    "theme": "indigo"
+  },
+  "labels": [
+    "lab",
+    "winter"
+  ],
+  "archived": false
+}
